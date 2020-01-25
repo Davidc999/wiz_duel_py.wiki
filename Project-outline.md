@@ -1,3 +1,5 @@
+# Class Design
+
 The project will have the following classes:
 * main game class - setup local/remote play, and start the game.
 * Player - Abstract base class. This will be the class that controls getting input from the player, and outputting and messages to the player.
@@ -8,3 +10,4 @@ The project will have the following classes:
   * Monster - will represent summoned monsters.
 * Wizard move - this class will hold the move a wizard has made this turn - which spells he cast and at what target.
 * status effect - this class will represent an active status effect on an entity.
+# Game Flow

@@ -43,3 +43,11 @@
 | Protection from evil | WWP |
 | Counter-spell | WWS |
 | stab | > |
+
+# Types
+Spells are divided into the following types:
+* Summon
+* HP modifying - these are the easiest to implement.
+* Status effect
+* Global status effect
+* Special
